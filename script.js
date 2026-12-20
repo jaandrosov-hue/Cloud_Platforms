@@ -10,3 +10,5 @@ function showCloudInfo() {
     document.getElementById("cloudInfo").textContent =
         "Хмарні обчислення — модель надання обчислювальних ресурсів через мережу Інтернет.";
 }
+// фівіпкачвпрчяівкачмячс
+в
